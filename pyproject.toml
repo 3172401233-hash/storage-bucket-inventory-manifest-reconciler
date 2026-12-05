@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=41"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "storage-bucket-inventory-manifest-reconciler"
+version = "1.0.0"
+description = "Version-aware offline reconciler for bucket inventory manifests, object versions, delete markers and object events"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "feedback task" }]
+keywords = ["s3", "inventory", "versioning", "delete-marker", "reconciliation"]
+dependencies = []
+
+[project.scripts]
+inventory-reconciler = "inventory_reconciler.cli:main"
+
+[tool.setuptools]
+packages = ["inventory_reconciler"]

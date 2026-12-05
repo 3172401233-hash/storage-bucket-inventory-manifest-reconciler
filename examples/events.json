@@ -1,0 +1,55 @@
+[
+  {
+    "event_id": "evt-aaa2-put",
+    "event_time": "2026-12-02T01:30:00Z",
+    "event_name": "ObjectCreated:Put",
+    "bucket": "demo-versioned-bucket",
+    "key": "photos/2026/a.jpg",
+    "version_id": "v-aaa-2",
+    "etag": "etag-aaa-2"
+  },
+  {
+    "event_id": "evt-l2-put",
+    "event_time": "2026-12-04T01:10:00Z",
+    "event_name": "ObjectCreated:Put",
+    "bucket": "demo-versioned-bucket",
+    "key": "logs/app.log",
+    "version_id": "v-l2",
+    "etag": "etag-l2"
+  },
+  {
+    "event_id": "evt-l2-put",
+    "event_time": "2026-12-04T01:10:00Z",
+    "event_name": "ObjectCreated:Put",
+    "bucket": "demo-versioned-bucket",
+    "key": "logs/app.log",
+    "version_id": "v-l2",
+    "etag": "etag-l2",
+    "note": "at-least-once redelivery with same event id"
+  },
+  {
+    "event_id": "evt-docs-dm",
+    "event_time": "2026-12-04T03:00:00Z",
+    "event_name": "ObjectRemoved:DeleteMarkerCreated",
+    "bucket": "demo-versioned-bucket",
+    "key": "docs/readme.txt",
+    "version_id": "dm-d2"
+  },
+  {
+    "event_id": "evt-brand-put",
+    "event_time": "2026-12-05T06:00:00Z",
+    "event_name": "ObjectCreated:Put",
+    "bucket": "demo-versioned-bucket",
+    "key": "brand/new.txt",
+    "version_id": "v-n1",
+    "etag": "etag-n1"
+  },
+  {
+    "event_id": "evt-tmp-dm-delete",
+    "event_time": "2026-12-05T07:00:00Z",
+    "event_name": "ObjectRemoved:Delete",
+    "bucket": "demo-versioned-bucket",
+    "key": "tmp/scratch.log",
+    "version_id": "dm-t1"
+  }
+]
